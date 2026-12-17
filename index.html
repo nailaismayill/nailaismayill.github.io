@@ -1,0 +1,1476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Naila Ismayil, a Computer Science and Engineering student at REVA University interested in cybersecurity, cloud computing, web development, and IoT.">
+  <meta name="theme-color" content="#fff8fa">
+  <title>Naila Ismayil | Portfolio</title>
+
+  <style>
+    :root {
+      --background: #fffaf9;
+      --surface: #ffffff;
+      --surface-pink: #fff0f4;
+      --pink: #bd5578;
+      --pink-dark: #963653;
+      --pink-light: #f4dce5;
+      --text: #30252b;
+      --muted: #62545b;
+      --border: #eadde2;
+      --shadow: 0 12px 35px rgba(91, 48, 65, 0.07);
+      --radius: 16px;
+      --content-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--pink-dark);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #762640;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--pink);
+      outline-offset: 4px;
+      border-radius: 5px;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(var(--content-width), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 82px 0;
+      scroll-margin-top: 76px;
+    }
+
+    .section-heading {
+      margin-bottom: 34px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 9px;
+      color: var(--pink-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-size: clamp(27px, 4vw, 36px);
+      letter-spacing: -1px;
+    }
+
+    .section-intro {
+      max-width: 650px;
+      margin-top: 12px;
+      color: var(--muted);
+    }
+
+    /* Navigation */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 250, 249, 0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-inner {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--text);
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      white-space: nowrap;
+    }
+
+    .brand span {
+      color: var(--pink-dark);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 21px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 650;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--pink-dark);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 610px;
+      display: flex;
+      align-items: center;
+      padding: 100px 0 90px;
+      background:
+        radial-gradient(ellipse at 85% 15%, #f8e5ec 0, transparent 38%),
+        var(--background);
+    }
+
+    .hero-content {
+      max-width: 790px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      padding: 7px 14px;
+      margin-bottom: 23px;
+      border: 1px solid var(--pink-light);
+      border-radius: 30px;
+      background: var(--surface-pink);
+      color: var(--pink-dark);
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .hero h1 {
+      margin-bottom: 17px;
+      font-size: clamp(42px, 7vw, 76px);
+      letter-spacing: -3px;
+    }
+
+    .hero h1 span {
+      color: var(--pink-dark);
+    }
+
+    .hero-subtitle {
+      margin-bottom: 17px;
+      color: var(--muted);
+      font-size: clamp(17px, 2.5vw, 22px);
+      font-weight: 600;
+    }
+
+    .hero-description {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 21px;
+      border: 1px solid var(--pink-dark);
+      border-radius: 8px;
+      background: var(--pink-dark);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 750;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: #762640;
+      color: #ffffff;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--pink-dark);
+    }
+
+    .button.secondary:hover {
+      background: var(--surface-pink);
+      color: #762640;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .about-copy p {
+      margin-bottom: 15px;
+      color: var(--muted);
+    }
+
+    .about-facts {
+      display: grid;
+      gap: 13px;
+    }
+
+    .fact-card {
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+    }
+
+    .fact-card strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--pink-dark);
+      font-size: 12px;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+    }
+
+    .fact-card span {
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .interest-tags,
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .interest-tags {
+      margin-top: 23px;
+    }
+
+    .tag {
+      padding: 6px 11px;
+      border: 1px solid var(--pink-light);
+      border-radius: 30px;
+      background: var(--surface-pink);
+      color: var(--pink-dark);
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    /* Activities / Learning Journey */
+
+    .journey-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .journey-card {
+      padding: 23px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .journey-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+    }
+
+    .card-label {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: var(--pink-dark);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .journey-card h3 {
+      margin-bottom: 9px;
+      font-size: 18px;
+    }
+
+    .journey-card p {
+      margin-bottom: 13px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .text-link {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 13px;
+      font-weight: 750;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .placeholder-note {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* Projects */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: 0 5px 18px rgba(91, 48, 65, 0.035);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 15px;
+    }
+
+    .project-number {
+      color: var(--pink-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .project-type {
+      padding: 5px 9px;
+      border-radius: 30px;
+      background: var(--surface-pink);
+      color: var(--pink-dark);
+      font-size: 10px;
+      font-weight: 750;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .project-subtitle {
+      margin-bottom: 14px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .project-details {
+      margin: 0 0 17px 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .project-details li {
+      margin-bottom: 6px;
+      padding-left: 2px;
+    }
+
+    .stack-label {
+      margin-bottom: 8px;
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .tech-stack {
+      margin-bottom: 19px;
+    }
+
+    .tech-stack span {
+      padding: 5px 9px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #fffafb;
+      color: #51434a;
+      font-size: 11px;
+      font-weight: 650;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 13px;
+    }
+
+    .project-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 38px;
+      padding: 8px 13px;
+      border: 1px solid var(--pink-dark);
+      border-radius: 7px;
+      background: var(--surface-pink);
+      color: var(--pink-dark);
+      font-size: 12px;
+      font-weight: 750;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .project-links a:hover {
+      background: var(--pink-dark);
+      color: #ffffff;
+    }
+
+    /* Skills */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+    }
+
+    .skill-card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: var(--surface);
+    }
+
+    .skill-card h3 {
+      margin-bottom: 14px;
+      color: var(--pink-dark);
+      font-size: 16px;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 2;
+    }
+
+    /* Experience & Community */
+
+    .experience-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .experience-item {
+      display: grid;
+      grid-template-columns: 12px 1fr;
+      gap: 17px;
+      padding: 19px 21px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+    }
+
+    .experience-dot {
+      width: 10px;
+      height: 10px;
+      margin-top: 7px;
+      border-radius: 50%;
+      background: var(--pink-dark);
+    }
+
+    .experience-item h3 {
+      margin-bottom: 5px;
+      font-size: 16px;
+    }
+
+    .experience-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Education */
+
+    .education-card {
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .education-card h3 {
+      margin-bottom: 7px;
+      font-size: 21px;
+    }
+
+    .education-institution {
+      margin-bottom: 12px;
+      color: var(--pink-dark);
+      font-weight: 700;
+    }
+
+    .education-card p {
+      color: var(--muted);
+    }
+
+    .coursework {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 18px;
+    }
+
+    .coursework span {
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: #fffafb;
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    /* Contact */
+
+    .contact-section {
+      background:
+        radial-gradient(ellipse at 15% 90%, #f8e5ec 0, transparent 40%),
+        var(--surface-pink);
+    }
+
+    .contact-card {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-card p {
+      margin: 15px auto 25px;
+      color: var(--muted);
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 13px;
+    }
+
+    .contact-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 9px 15px;
+      border: 1px solid var(--pink-dark);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--pink-dark);
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    .contact-links a:hover {
+      background: var(--pink-dark);
+      color: #ffffff;
+    }
+
+    /* Footer */
+
+    footer {
+      padding: 23px 0;
+      border-top: 1px solid var(--border);
+      background: var(--background);
+      text-align: center;
+    }
+
+    footer p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer a {
+      font-weight: 750;
+    }
+
+    /* Responsive layout */
+
+    @media (max-width: 850px) {
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links a {
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 540px;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: min(100% - 32px, var(--content-width));
+      }
+
+      .section {
+        padding: 65px 0;
+      }
+
+      .nav-inner {
+        min-height: 64px;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        padding: 17px 22px 22px;
+        border-bottom: 1px solid var(--border);
+        background: var(--background);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 3px 0;
+        font-size: 14px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 85px 0 75px;
+      }
+
+      .hero h1 {
+        letter-spacing: -2px;
+      }
+
+      .about-grid,
+      .journey-grid,
+      .projects-grid,
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-grid {
+        gap: 23px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .hero-actions,
+      .contact-links {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-actions .button,
+      .contact-links a {
+        width: 100%;
+      }
+
+      .project-card {
+        padding: 19px;
+      }
+
+      .project-card h3 {
+        font-size: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Naila Ismayil home">
+        Naila<span>.</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        aria-label="Open navigation menu"
+      >
+        Menu
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Community</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tag">Computer Science & Engineering Student</span>
+
+          <h1>Hi, I'm <span>Naila Ismayil.</span></h1>
+
+          <p class="hero-subtitle">
+            B.Tech CSE student at REVA University
+          </p>
+
+          <p class="hero-description">
+            Interested in cybersecurity, cloud computing, web development,
+            and emerging technologies. I enjoy exploring ideas, building
+            practical projects, and learning through collaboration.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button" href="#projects">Explore Projects</a>
+            <a class="button secondary" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">A little about me</span>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I'm Naila Ismayil, a third-semester B.Tech Computer Science
+              student specialising in IoT and Cyber Security at REVA University.
+            </p>
+
+            <p>
+              I enjoy building practical projects, exploring emerging
+              technologies, and collaborating with others to turn ideas
+              into meaningful solutions.
+            </p>
+
+            <p>
+              Beyond technology, I love public speaking, design, literature,
+              and reading. I'm always curious to learn something new.
+            </p>
+
+            <div class="interest-tags" aria-label="Areas of interest">
+              <span class="tag">Cybersecurity</span>
+              <span class="tag">Cloud Computing</span>
+              <span class="tag">Web Development</span>
+              <span class="tag">IoT</span>
+              <span class="tag">Game Development</span>
+              <span class="tag">Design</span>
+              <span class="tag">Literature</span>
+            </div>
+          </div>
+
+          <div class="about-facts">
+            <div class="fact-card">
+              <strong>Education</strong>
+              <span>B.Tech CSE</span>
+            </div>
+
+            <div class="fact-card">
+              <strong>Specialisation</strong>
+              <span>IoT & Cyber Security</span>
+            </div>
+
+            <div class="fact-card">
+              <strong>University</strong>
+              <span>REVA University</span>
+            </div>
+
+            <div class="fact-card">
+              <strong>CGPA</strong>
+              <span>9.2 / 10</span>
+            </div>
+
+            <div class="fact-card">
+              <strong>Location</strong>
+              <span>Bengaluru, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities / Learning Journey -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Learning by doing</span>
+          <h2>Activities & Learning Journey</h2>
+          <p class="section-intro">
+            A few steps in my journey of learning development tools,
+            practising problem-solving, and collaborating with others.
+          </p>
+        </div>
+
+        <div class="journey-grid">
+
+          <article class="journey-card">
+            <span class="card-label">Getting Started</span>
+            <h3>Hello World Repository</h3>
+            <p>
+              My introductory GitHub repository, representing an early
+              step in learning how to create and manage projects using GitHub.
+            </p>
+            <a
+              class="text-link"
+              href="https://github.com/nailaismayill/Portfolio-Building"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View Hello World Repository</a>
+          </article>
+
+          <article class="journey-card">
+            <span class="card-label">Development Workflow</span>
+            <h3>Git & GitHub Workflow</h3>
+            <p>
+              Learning to work with repositories, cloning, commits, pushing,
+              branching, merging, and resolving merge conflicts.
+            </p>
+            <a
+              class="text-link"
+              href="https://github.com/nailaismayill"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Explore my GitHub profile</a>
+          </article>
+
+          <article class="journey-card">
+            <span class="card-label">Collaboration</span>
+            <h3>VS Code Live Share</h3>
+            <p>
+              Practised collaborative coding through Visual Studio Code
+              Live Share, working alongside my partner, Yumna Amber,
+              in a shared editing session.
+            </p>
+          </article>
+
+          <article class="journey-card">
+            <span class="card-label">Problem Solving</span>
+            <h3>LeetCode Practice & Solutions</h3>
+            <p>
+              Maintaining a separate GitHub repository for organising
+              and sharing my LeetCode solutions as I practise programming
+              and problem-solving.
+            </p>
+            <a
+              class="text-link"
+              href="https://github.com/nailaismayill/leetcode-solutions"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View LeetCode Solutions on GitHub</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Things I've worked on</span>
+          <h2>Projects</h2>
+          <p class="section-intro">
+            A selection of projects involving web development, AI,
+            programming, and the Internet of Things.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- ZeroWaste -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">01 / PROJECT</span>
+              <span class="project-type">Web · AI</span>
+            </div>
+
+            <h3>ZeroWaste</h3>
+            <p class="project-subtitle">
+              Surplus Food Redistribution Platform
+            </p>
+
+            <ul class="project-details">
+              <li>
+                Connects food donors with nearby NGOs through role-based
+                workspaces and food redistribution workflows.
+              </li>
+              <li>
+                Includes food safety screening, explainable seven-factor
+                matching, and pickup-to-distribution tracking.
+              </li>
+              <li>
+                In-browser dish recognition supports 20 dishes with
+                91% top-1 test accuracy; spoilage-risk prediction
+                achieves 0.96 ROC-AUC.
+              </li>
+            </ul>
+
+            <p class="stack-label">Technology Stack</p>
+            <div class="tech-stack">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Supabase</span>
+              <span>PostgreSQL</span>
+              <span>PostGIS</span>
+              <span>Leaflet</span>
+              <span>PyTorch</span>
+              <span>ONNX Runtime Web</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://zerowaste-mauve-alpha.vercel.app/"
+                 target="_blank" rel="noopener noreferrer">Live Project</a>
+              <a href="https://github.com/ShreyasLoL/ZeroWaste"
+                 target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Stayly -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">02 / PROJECT</span>
+              <span class="project-type">Web Development</span>
+            </div>
+
+            <h3>Stayly</h3>
+            <p class="project-subtitle">
+              Hotel Management System
+            </p>
+
+            <ul class="project-details">
+              <li>
+                A hotel operations dashboard for managing rooms,
+                reservations, guest information, and housekeeping.
+              </li>
+              <li>
+                Supports email and password authentication, along with
+                reservation, check-in, check-out, and cancellation workflows.
+              </li>
+              <li>
+                Room statuses are updated as reservation and guest
+                activities change.
+              </li>
+            </ul>
+
+            <p class="stack-label">Technology Stack</p>
+            <div class="tech-stack">
+              <span>React</span>
+              <span>Vite</span>
+              <span>Supabase</span>
+              <span>PostgreSQL</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://stayly-hotel-management.vercel.app/"
+                 target="_blank" rel="noopener noreferrer">Live Project</a>
+              <a href="https://github.com/nailaismayill/stayly-hotel-management"
+                 target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- ittisal -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">03 / PROJECT</span>
+              <span class="project-type">Web Development</span>
+            </div>
+
+            <h3>ittisal <span lang="ar">| اتصال</span></h3>
+            <p class="project-subtitle">
+              GCC Job Platform
+            </p>
+
+            <ul class="project-details">
+              <li>
+                A job platform with job-seeker accounts, profile management,
+                and resume uploads.
+              </li>
+              <li>
+                Includes job search, filters, Easy Apply, and manual
+                application options.
+              </li>
+              <li>
+                Supports English and Arabic interfaces and multiple themes.
+                Employer and investor portals are planned, not implemented.
+              </li>
+            </ul>
+
+            <p class="stack-label">Technology Stack</p>
+            <div class="tech-stack">
+              <span>Next.js</span>
+              <span>React</span>
+              <span>Tailwind CSS</span>
+              <span>Framer Motion</span>
+              <span>Supabase</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://ittisal-ten.vercel.app/"
+                 target="_blank" rel="noopener noreferrer">Live Project</a>
+              <a href="https://github.com/MohammadOmar1054/ittisal"
+                 target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- 2D Graphics Editor -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">04 / PROJECT</span>
+              <span class="project-type">Programming</span>
+            </div>
+
+            <h3>2D Graphics Editor</h3>
+            <p class="project-subtitle">
+              Terminal-Based Graphics Editor
+            </p>
+
+            <ul class="project-details">
+              <li>
+                A C-based terminal application for rendering lines,
+                rectangles, circles, and triangles.
+              </li>
+              <li>
+                Uses the Bresenham Line Algorithm and Midpoint Circle
+                Algorithm.
+              </li>
+              <li>
+                Supports adding, modifying, deleting, and clearing shapes.
+              </li>
+            </ul>
+
+            <p class="stack-label">Technology Stack</p>
+            <div class="tech-stack">
+              <span>C</span>
+              <span>Bresenham Line Algorithm</span>
+              <span>Midpoint Circle Algorithm</span>
+            </div>
+          </article>
+
+          <!-- MediAI -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">05 / PROJECT</span>
+              <span class="project-type">AI · Web</span>
+            </div>
+
+            <h3>MediAI</h3>
+            <p class="project-subtitle">
+              AI Health Chatbot
+            </p>
+
+            <ul class="project-details">
+              <li>
+                A responsive chat interface built to interact with
+                the Anthropic Claude API.
+              </li>
+              <li>
+                Presents symptom-analysis information through
+                structured cards in the chat interface.
+              </li>
+            </ul>
+
+            <p class="stack-label">Technology Stack</p>
+            <div class="tech-stack">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Anthropic Claude API</span>
+            </div>
+          </article>
+
+          <!-- IoT Smart Classroom -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">06 / PROJECT</span>
+              <span class="project-type">Internet of Things</span>
+            </div>
+
+            <h3>IoT Smart Classroom</h3>
+            <p class="project-subtitle">
+              Energy Management System
+            </p>
+
+            <ul class="project-details">
+              <li>
+                An IoT-based classroom energy monitoring and automation
+                project using sensor inputs.
+              </li>
+              <li>
+                Uses motion, light, temperature, humidity, and sound
+                sensing components.
+              </li>
+              <li>
+                Uses ThingSpeak and MQTT for connected data communication.
+              </li>
+            </ul>
+
+            <p class="stack-label">Technology Stack</p>
+            <div class="tech-stack">
+              <span>Arduino</span>
+              <span>NodeMCU ESP8266</span>
+              <span>PIR Sensor</span>
+              <span>LDR</span>
+              <span>DHT22</span>
+              <span>KY-038</span>
+              <span>ThingSpeak</span>
+              <span>MQTT</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">My technical toolkit</span>
+          <h2>Skills</h2>
+          <p class="section-intro">
+            Technologies, tools, and concepts I have worked with
+            through coursework and projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card">
+            <h3>Programming & Web Languages</h3>
+            <p>
+              Python · C · C++ · Java · HTML · CSS · JavaScript · TypeScript
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Frameworks & Platforms</h3>
+            <p>
+              React · Next.js · Vite · Supabase · Vercel · Arduino · ThingSpeak
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Tools</h3>
+            <p>
+              Git · GitHub · Visual Studio Code · Google Colab
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Concepts</h3>
+            <p>
+              Object-Oriented Programming · Data Structures · Internet of
+              Things · Database Management · Web Application Development
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Community -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Beyond the classroom</span>
+          <h2>Experience & Community</h2>
+          <p class="section-intro">
+            Involvement in student communities, campus activities,
+            and collaborative events.
+          </p>
+        </div>
+
+        <div class="experience-list">
+
+          <article class="experience-item">
+            <span class="experience-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Technical Team Member — OS Code REVA</h3>
+              <p>
+                Involved in the technical team of the OS Code student club.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <span class="experience-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Design Team Member — GDG On Campus REVA</h3>
+              <p>
+                Contributing as a member of the club's design team.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <span class="experience-dot" aria-hidden="true"></span>
+            <div>
+              <h3>PR & Marketing Member — IDC REVA</h3>
+              <p>
+                Part of the public relations and marketing team.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <span class="experience-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Smart India Hackathon</h3>
+              <p>
+                Participated in the first round of Smart India Hackathon
+                at REVA University.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <span class="experience-dot" aria-hidden="true"></span>
+            <div>
+              <h3>REVA RIFT</h3>
+              <p>
+                Involved in organising the REVA RIFT event.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-item">
+            <span class="experience-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Google Student Ambassador</h3>
+              <p>
+                Student ambassador involvement.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education / Coursework -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Academic background</span>
+          <h2>Education & Coursework</h2>
+        </div>
+
+        <article class="education-card">
+          <h3>Bachelor of Technology — Computer Science & Engineering</h3>
+          <p class="education-institution">
+            REVA University
+          </p>
+
+          <p>
+            Specialisation: Internet of Things and Cyber Security
+            (including Blockchain).
+          </p>
+
+          <p>
+            CGPA: 9.2 / 10
+          </p>
+
+          <div class="coursework" aria-label="Relevant coursework">
+            <span>Probability & Statistics</span>
+            <span>Advanced C Programming with Copilot</span>
+            <span>Internet of Things</span>
+            <span>Data Structures</span>
+            <span>Web Application Development</span>
+            <span>Database Management Systems</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <span class="eyebrow">Let's connect</span>
+          <h2>Get in Touch</h2>
+
+          <p>
+            Interested in connecting, collaborating, or discussing
+            technology and projects? Feel free to reach out.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:25020101420@reva.edu.in">
+              Email Me
+            </a>
+
+            <a
+              href="https://github.com/nailaismayill"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Profile
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>
+        Designed and built by Naila Ismayil ·
+        <a href="#home">Back to top</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    function closeMenu() {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        closeMenu();
+        menuToggle.focus();
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 700) {
+        closeMenu();
+      }
+    });
+  </script>
+
+</body>
+</html>
